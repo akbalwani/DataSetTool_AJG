@@ -1,0 +1,8 @@
+streamlit
+pandas
+xlsxwriter
+openpyxl
+dotenv
+requests_toolbelt
+urllib3
+requests

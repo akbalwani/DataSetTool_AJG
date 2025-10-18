@@ -1,0 +1,7 @@
+[
+  {
+    "op": "add",
+    "path": "/additionalAttributes/<subscriptionFolderName>.allowUpload",
+    "value": "true"
+  }
+]

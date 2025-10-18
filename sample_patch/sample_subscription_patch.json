@@ -1,0 +1,7 @@
+[
+  {
+    "op": "add",
+"path":"/flowAttributes/userVars.allowUpload",
+"value": "true"
+  }
+]
